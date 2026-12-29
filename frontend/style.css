@@ -53,24 +53,26 @@ input:focus {
 }
 
 button {
-    padding: 11px 18px;
-    border: none;
-    border-radius: 6px;
-    background: #2563eb;
+    width: 90px;
+    height: 40px;
+    padding: 0;
+    border-radius: 30px;
+    background: green;
     color: white;
-    font-size: 14px;
+    font-size: 15px;
     cursor: pointer;
     margin: 4px;
+
 }
 
 button:hover {
-    background: #1d4ed8;
+    background: blue;
 }
 
 form button {
     width: 100%;
     margin: 5px 0;
-    font-size: 16px;
+    font-size: 15px;
 }
 
 table {
@@ -81,7 +83,8 @@ table {
     box-shadow: 0 4px 15px rgba(0, 0, 0, 0.06);
 }
 
-th, td {
+th,
+td {
     padding: 14px;
     text-align: center;
     border-bottom: 1px solid #e5e7eb;
@@ -129,8 +132,19 @@ tr:hover {
     font-family: Arial, sans-serif;
     resize: vertical;
 }
+
 #enquiry_details:focus {
     outline: none;
     border-color: #2563eb;
     box-shadow: 0 0 5px rgba(37, 99, 235, 0.2);
+}
+
+.delete-btn {
+    background-color: red;
+    color: white;
+    border: none;
+}
+
+.delete-btn:hover {
+    background-color: darkred;
 }

@@ -39,7 +39,7 @@ function displayEnquiries(enquiries) {
             <td>${submittedAt}</td>
             <td>
                 <button onclick="editEnquiry(${enquiry.id})">Edit</button>
-                <button onclick="deleteEnquiry(${enquiry.id})">Delete</button>
+                <button class="delete-btn" onclick="deleteEnquiry(${enquiry.id})">Delete</button>
             </td>
         `;
 
